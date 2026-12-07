@@ -45,7 +45,7 @@ class LivenessOutcome {
 /// where to turn and fills up as the head moves; when it is full the photo is taken
 /// automatically.
 class LivenessCheck extends StatefulWidget {
-  /// Base URL of the liveness server, e.g. `https://liveness.bank.mn`.
+  /// Base URL of the liveness server, e.g. `https://YOUR-LIVENESS-SERVER`.
   final String serverUrl;
   final String sessionId;
   final String sessionToken;
